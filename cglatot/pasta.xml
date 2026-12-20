@@ -13,7 +13,7 @@
   <Category>Tools: MediaApp:Other Other:</Category>
   <WebUI>http://[IP]:[PORT:80]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/cglatot/unraid-templates/master/cglatot/pasta.xml</TemplateURL>
-  <Icon>https://www.pastatool.com/images/android-chrome-512.png</Icon>
+  <Icon>https://raw.githubusercontent.com/cglatot/unraid-templates/master/images/pasta-icon.png</Icon>
   <DonateText>Enjoying the tool? Consider adding to my coffee funds :)</DonateText>
   <DonateLink>https://ko-fi.com/cglatot</DonateLink>
   <Config Name="WebUI" Target="80" Default="8087" Mode="tcp" Description="WebUI Port" Type="Port" Display="always" Required="true" Mask="false">8087</Config>
